@@ -1,0 +1,17 @@
+
+# macOS
+.DS_Store
+
+# Build outputs
+Debug/
+Release/
+*.obj
+*.out
+*.d
+
+# Local development tools
+.codex/
+.theia/
+
+# KiCad cache
+fp-info-cache
